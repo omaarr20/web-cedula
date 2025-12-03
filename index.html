@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Validador de Cédula de Identidad y Electoral</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Validar Cédula</h1>
+    <p class="descripcion">
+      Introduce el número de cédula (con o sin guiones) para validar usando el módulo 10.
+    </p>
+
+    <form id="formCedula">
+      <label for="cedula">Cédula de identidad y electoral</label>
+      <input
+        type="text"
+        id="cedula"
+        placeholder="Ej: 001-1234567-8"
+        autocomplete="off"
+      />
+      <button type="submit">Validar</button>
+    </form>
+
+    <div id="resultado" class="mensaje"></div>
+
+    <p class="nota">
+      La cédula válida debe tener 11 dígitos y cumplir la regla de módulo 10.
+    </p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
